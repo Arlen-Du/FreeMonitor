@@ -1,0 +1,8 @@
+.build/
+.build-release/
+.dmg-stage/
+dist/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store

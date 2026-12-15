@@ -1,0 +1,324 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000010000000000000001 /* FreeMonitorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000001 /* FreeMonitorApp.swift */; };
+		AA0000020000000000000002 /* VirtualDisplayConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000020000000000000002 /* VirtualDisplayConfig.swift */; };
+		AA0000030000000000000003 /* DisplayPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000030000000000000003 /* DisplayPreset.swift */; };
+		AA0000040000000000000004 /* VirtualDisplayInstance.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000040000000000000004 /* VirtualDisplayInstance.swift */; };
+		AA0000050000000000000005 /* ConfigStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000050000000000000005 /* ConfigStore.swift */; };
+		AA0000060000000000000006 /* DisplayManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000060000000000000006 /* DisplayManager.swift */; };
+		AA0000070000000000000007 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000070000000000000007 /* MenuBarView.swift */; };
+		AA0000080000000000000008 /* DisplayEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000080000000000000008 /* DisplayEditorView.swift */; };
+		AA0000090000000000000009 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000090000000000000009 /* SettingsView.swift */; };
+		AA0000100000000000000010 /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000140000000000000014 /* MainWindowView.swift */; };
+		AA0000110000000000000011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB0000150000000000000015 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BB0000000000000000000000 /* FreeMonitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FreeMonitor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000010000000000000001 /* FreeMonitorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeMonitorApp.swift; sourceTree = "<group>"; };
+		BB0000020000000000000002 /* VirtualDisplayConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualDisplayConfig.swift; sourceTree = "<group>"; };
+		BB0000030000000000000003 /* DisplayPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayPreset.swift; sourceTree = "<group>"; };
+		BB0000040000000000000004 /* VirtualDisplayInstance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualDisplayInstance.swift; sourceTree = "<group>"; };
+		BB0000050000000000000005 /* ConfigStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigStore.swift; sourceTree = "<group>"; };
+		BB0000060000000000000006 /* DisplayManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayManager.swift; sourceTree = "<group>"; };
+		BB0000070000000000000007 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		BB0000080000000000000008 /* DisplayEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayEditorView.swift; sourceTree = "<group>"; };
+		BB0000090000000000000009 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BB0000100000000000000010 /* CGVirtualDisplay.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CGVirtualDisplay.h; sourceTree = "<group>"; };
+		BB0000110000000000000011 /* FreeMonitor-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "FreeMonitor-Bridging-Header.h"; sourceTree = "<group>"; };
+		BB0000120000000000000012 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000130000000000000013 /* FreeMonitor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FreeMonitor.entitlements; sourceTree = "<group>"; };
+		BB0000140000000000000014 /* MainWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowView.swift; sourceTree = "<group>"; };
+		BB0000150000000000000015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CC0000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DD0000000000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				DD0000010000000000000001 /* FreeMonitor */,
+				DD0000020000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DD0000010000000000000001 /* FreeMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				DD0000030000000000000003 /* App */,
+				DD0000040000000000000004 /* Bridge */,
+				DD0000050000000000000005 /* Models */,
+				DD0000060000000000000006 /* Core */,
+				DD0000070000000000000007 /* Views */,
+				BB0000150000000000000015 /* Assets.xcassets */,
+				BB0000130000000000000013 /* FreeMonitor.entitlements */,
+			);
+			path = FreeMonitor;
+			sourceTree = "<group>";
+		};
+		DD0000020000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000000 /* FreeMonitor.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DD0000030000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000001 /* FreeMonitorApp.swift */,
+				BB0000120000000000000012 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DD0000040000000000000004 /* Bridge */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000100000000000000010 /* CGVirtualDisplay.h */,
+				BB0000110000000000000011 /* FreeMonitor-Bridging-Header.h */,
+			);
+			path = Bridge;
+			sourceTree = "<group>";
+		};
+		DD0000050000000000000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000020000000000000002 /* VirtualDisplayConfig.swift */,
+				BB0000030000000000000003 /* DisplayPreset.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DD0000060000000000000006 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000040000000000000004 /* VirtualDisplayInstance.swift */,
+				BB0000050000000000000005 /* ConfigStore.swift */,
+				BB0000060000000000000006 /* DisplayManager.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		DD0000070000000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000070000000000000007 /* MenuBarView.swift */,
+				BB0000080000000000000008 /* DisplayEditorView.swift */,
+				BB0000090000000000000009 /* SettingsView.swift */,
+				BB0000140000000000000014 /* MainWindowView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE0000010000000000000001 /* FreeMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF0000020000000000000002 /* Build configuration list for PBXNativeTarget "FreeMonitor" */;
+			buildPhases = (
+				EE0000020000000000000002 /* Sources */,
+				CC0000010000000000000001 /* Frameworks */,
+				EE0000030000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FreeMonitor;
+			productName = FreeMonitor;
+			productReference = BB0000000000000000000000 /* FreeMonitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EE0000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					EE0000010000000000000001 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = FF0000010000000000000001 /* Build configuration list for PBXProject "FreeMonitor" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DD0000000000000000000000;
+			productRefGroup = DD0000020000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE0000010000000000000001 /* FreeMonitor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE0000030000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000110000000000000011 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EE0000020000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000010000000000000001 /* FreeMonitorApp.swift in Sources */,
+				AA0000020000000000000002 /* VirtualDisplayConfig.swift in Sources */,
+				AA0000030000000000000003 /* DisplayPreset.swift in Sources */,
+				AA0000040000000000000004 /* VirtualDisplayInstance.swift in Sources */,
+				AA0000050000000000000005 /* ConfigStore.swift in Sources */,
+				AA0000060000000000000006 /* DisplayManager.swift in Sources */,
+				AA0000070000000000000007 /* MenuBarView.swift in Sources */,
+				AA0000080000000000000008 /* DisplayEditorView.swift in Sources */,
+				AA0000090000000000000009 /* SettingsView.swift in Sources */,
+				AA0000100000000000000010 /* MainWindowView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		FF0000100000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		FF0000110000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		FF0000200000000000000020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FreeMonitor/FreeMonitor.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FreeMonitor/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.freemonitor.app;
+				PRODUCT_NAME = FreeMonitor;
+				SWIFT_OBJC_BRIDGING_HEADER = "FreeMonitor/Bridge/FreeMonitor-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+		FF0000210000000000000021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FreeMonitor/FreeMonitor.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FreeMonitor/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.freemonitor.app;
+				PRODUCT_NAME = FreeMonitor;
+				SWIFT_OBJC_BRIDGING_HEADER = "FreeMonitor/Bridge/FreeMonitor-Bridging-Header.h";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF0000010000000000000001 /* Build configuration list for PBXProject "FreeMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF0000100000000000000010 /* Debug */,
+				FF0000110000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF0000020000000000000002 /* Build configuration list for PBXNativeTarget "FreeMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF0000200000000000000020 /* Debug */,
+				FF0000210000000000000021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EE0000000000000000000000 /* Project object */;
+}
